@@ -1,5 +1,7 @@
 # 电力通信安全与报文过滤平台
 
+[![CI](https://github.com/pasariga/power-grid-security/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pasariga/power-grid-security/actions/workflows/ci.yml)
+
 [English](README.md) · [下载最新版本](https://github.com/pasariga/power-grid-security/releases/latest) · [性能评估方法](docs/benchmarking.md)
 
 Power Grid Security 面向电力通信安全、访问控制算法验证和可复现性能评估。平台模拟调度主站、变电站和监控设备之间的通信。只有源 IP、目的 IP、源端口、目的端口、传输层协议五项全部匹配一条已启用规则时，系统才允许该记录。格式错误和未命中记录默认拒绝。
@@ -34,7 +36,7 @@ python3 scripts/manage.py start
 
 Windows 可双击 `启动平台.cmd`，也可以执行 `python scripts/manage.py start`。打开 [本机平台](http://127.0.0.1:8765/)，在「批量报文检测」导入 `data/packets.csv`。源码仓库包含 2,000 条示例记录，新数据库会初始化相应的 100 条白名单。执行 `python3 scripts/manage.py stop`，或在 Windows 双击 `停止平台.cmd` 停止。
 
-交互界面已在 Windows 11 验证。各平台的自动化验证见 [GitHub Actions](https://github.com/pasariga/power-grid-security/actions/workflows/ci.yml)。
+交互界面已在 Windows 11 验证。[GitHub Actions](https://github.com/pasariga/power-grid-security/actions/workflows/ci.yml) 在 Windows、Ubuntu 和 macOS 上均通过 Pytest、前端构建和回环服务启动检查。
 
 ## 系统架构
 

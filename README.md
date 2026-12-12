@@ -1,5 +1,7 @@
 # Power Grid Security
 
+[![CI](https://github.com/pasariga/power-grid-security/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pasariga/power-grid-security/actions/workflows/ci.yml)
+
 [简体中文](README.zh-CN.md) · [Latest release](https://github.com/pasariga/power-grid-security/releases/latest) · [Benchmark methodology](docs/benchmarking.md)
 
 A power grid communication security simulation platform featuring five-tuple whitelist filtering, multiple packet-matching algorithms, anomaly detection, and reproducible performance benchmarking.
@@ -36,7 +38,7 @@ python3 scripts/manage.py start
 
 On Windows, double-click `启动平台.cmd` or run `python scripts/manage.py start`. Open [the loopback dashboard](http://127.0.0.1:8765/) and import `data/packets.csv` under **批量报文检测**. The source repository includes 2,000 example records. A fresh SQLite database starts with the corresponding 100 rules. To stop, run `python3 scripts/manage.py stop` or open `停止平台.cmd` on Windows.
 
-The interactive dashboard was tested on Windows 11. See [GitHub Actions](https://github.com/pasariga/power-grid-security/actions/workflows/ci.yml) for automated platform checks.
+The interactive dashboard was tested on Windows 11. [GitHub Actions](https://github.com/pasariga/power-grid-security/actions/workflows/ci.yml) passed Pytest, the frontend build and a loopback startup check on Windows, Ubuntu and macOS.
 
 ## Architecture
 
