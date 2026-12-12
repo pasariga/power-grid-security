@@ -1,0 +1,22 @@
+{
+  "seed": 20261212,
+  "rules": 100,
+  "packets": 2000,
+  "distribution": {
+    "normal": 1400,
+    "unauthorized_source": 160,
+    "unauthorized_destination": 100,
+    "invalid_port": 120,
+    "protocol_mismatch": 80,
+    "high_frequency": 100,
+    "malformed": 40
+  },
+  "expected_filter": {
+    "allow": 1450,
+    "deny": 550
+  },
+  "expected_alert": {
+    "burst_allowed": 1,
+    "burst_denied": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "records": 100000,
+  "allowed": 72500,
+  "denied": 27500,
+  "alert_counts": {
+    "burst_allowed": 50,
+    "burst_denied": 50
+  },
+  "decision_mismatches": 0,
+  "alert_label_mismatches": 0,
+  "pytest_passed": 27,
+  "benchmark_cases": 14,
+  "algorithm_rows": 42,
+  "min_accuracy": 1.0,
+  "min_agreement": 1.0
+}
